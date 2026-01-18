@@ -15,7 +15,7 @@ Each sinner also possesses a small packet of information in the form of a struct
 ## Functions
 There are several files in the base directory of baphomet which provide convenience functions for doing things like generating audio and drawing meshes. The individual documentation for these is (going to probably be) listed below.
 
-[GFX](url)
+[GFX](https://github.com/Endomalgia/baphomet-core-advanced/wiki/GFX)
 General functions related to graphics and managing GLFW / OpenGL <br>
 [AUD](url)
 General functions related to audio and managing PortAudio <br>
