@@ -17,11 +17,11 @@ There are several files in the base directory of baphomet which provide convenie
 
 [GFX](https://github.com/Endomalgia/baphomet-core-advanced/wiki/GFX)
 General functions related to graphics and managing GLFW / OpenGL <br>
-[AUD](url)
+[AUD]
 General functions related to audio and managing PortAudio <br>
-[RING](url)
+[RING]
 General functions related to managing the ring system <br>
-[UTIL](url)
+[UTIL]
 General miscellaneous 'utility' functions <br><br>
 [ringpop](https://github.com/Endomalgia/ringpop)
 An asset management system. Additional information exists in its own repo
