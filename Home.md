@@ -1,5 +1,5 @@
 # Baphomet v0.2
-Baphomet is a simple & very barebones WIP C game engine with a general design based on how it feels to work with GameMaker Studio 2. For aesthetic flair (and partially to differentiate them from objects in OOP) objects are referred to as sinners who have particular 'events' (a sort of method) which are managed by an event manager, in this case referred  to as the 'ring system' (because sinners are kept on/in the ring(s), eh?, its not a perfect analogy). These events are: <br><br>
+Baphomet is a simple & very barebones WIP C game engine with a general design based on how it feels to work with GameMaker Studio 2. For aesthetic flair (and partially to differentiate them from objects in OOP) objects are referred to as sinners who have particular 'events' (a sort of method) which are managed by an event manager, in this case referred  to as the 'ring system' (because sinners are kept on/in the ring(s) of hell in dante's inferno, eh?, its not a perfect analogy). These events are: <br><br>
 **CREATE**  &emsp;&emsp;
 Called immediately as the sinner is added to the ring<br>
 **STEP**  &emsp;&emsp;&emsp;&nbsp;
