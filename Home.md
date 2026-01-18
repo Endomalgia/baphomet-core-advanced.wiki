@@ -11,7 +11,7 @@ Called.... actually I don't remember what this one is for<br>
 **DESTROY**  &emsp;
 Called on sinner deletion/removal from the ring<br>
 
-Each sinner also possesses a small packet of information in the form of a struct which is passed to each event method as it is called.
+Each sinner also possesses a small packet of information in the form of a struct which is passed to each event method as it is called. Further information and a brief tutorial for their use will be available [here].
 ## Functions
 There are several files in the base directory of baphomet which provide convenience functions & data structures for doing things like generating audio and drawing meshes. The individual documentation for these is (going to probably be) listed below.
 
