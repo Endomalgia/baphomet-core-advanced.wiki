@@ -13,7 +13,7 @@ Called on sinner deletion/removal from the ring<br>
 
 Each sinner also possesses a small packet of information in the form of a struct which is passed to each event method as it is called.
 ## Functions
-There are several files in the base directory of baphomet which provide convenience functions for doing things like generating audio and drawing meshes. The individual documentation for these is (going to probably be) listed below.
+There are several files in the base directory of baphomet which provide convenience functions & data structures for doing things like generating audio and drawing meshes. The individual documentation for these is (going to probably be) listed below.
 
 [GFX](https://github.com/Endomalgia/baphomet-core-advanced/wiki/GFX)
 General functions related to graphics and managing GLFW / OpenGL <br>
