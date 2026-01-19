@@ -1,5 +1,5 @@
 # GFX
-GFX manages functions which open windows, draw visual elements, and manage certain assets using [stb_image](https://github.com/nothings/stb). It's functions are contained within the [gfx.c](https://github.com/Endomalgia/baphomet-core-advanced/blob/main/gfx.c) and [gfx.h](https://github.com/Endomalgia/baphomet-core-advanced/blob/main/gfx.h) files. In addition to STB, the [cglm](https://github.com/recp/cglm) library was used heavily and many features would have been impossible without the help of the very lovely [learnopengl.com](https://learnopengl.com/).
+GFX manages functions which open windows, draw visual elements, and manage certain assets using [stb_image](https://github.com/nothings/stb). It's functions are contained within the [gfx.c](https://github.com/Endomalgia/baphomet-core-advanced/blob/main/include/baphomet/gfx.c) and [gfx.h](https://github.com/Endomalgia/baphomet-core-advanced/blob/main/include/baphomet/gfx.h) files. In addition to STB, the [cglm](https://github.com/recp/cglm) library was used heavily and many features would have been impossible without the help of the very lovely [learnopengl.com](https://learnopengl.com/).
 ### Window Management
 `GLFWwindow* gfxQuickWindowCreate(int width, int height, const char* title)`<br>
 `GLFWwindow* gfxGetActiveWindow()`
